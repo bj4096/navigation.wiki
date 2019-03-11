@@ -286,13 +286,13 @@
                 <a target="_blank" href="www.beian.gov.cn">公安部备案</a>
             </td>
             <td width="20%">
-                <a target="_blank" href="https://trello.com/">Trello 任务协作平台</a>
+                <a target="_blank" href="javascript:viod();">--</a>
             </td>
             <td width="20%">
-                <a target="_blank" href="javascript:viod();"> __ </a>
+                <a target="_blank" href="javascript:viod();">--</a>
             </td>
             <td width="20%">
-                <a target="_blank" href="javascript:viod();"> __ </a>
+                <a target="_blank" href="javascript:viod();">--</a>
             </td>
         </tr>
     </table>
