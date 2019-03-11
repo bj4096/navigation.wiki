@@ -47,6 +47,26 @@
             </td>
         </tr>
         <tr>
+            <th colspan="5">著名开源GitHub主页</th>
+        </tr>
+        <tr>
+            <td width="20%">
+                <a target="_blank" href="https://github.com/alibaba">阿里巴巴</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://github.com/apache">Apache</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://github.com/dianping">大众点评</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://github.com/Meituan-Dianping">美团点评</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://github.com/taobao">淘宝</a>
+            </td>
+        </tr>
+        <tr>
             <th colspan="5">网站/服务器运维</th>
         </tr>
         <tr>
