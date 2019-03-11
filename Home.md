@@ -6,7 +6,8 @@
 <body>
     <table width="100%" align="center">
         <tr>
-            <th colspan="5"><h1>技术栈全网导航</h1></th>
+            <th colspan="4"><h1>技术栈全网导航</h1></th>
+            <th><h4><a target="_blank" href="http://www.xiaolvji.com/u/114917778">日常网站导航</a></h3></th>
         </tr>
         <tr>
             <th colspan="5">技术资料</th>
