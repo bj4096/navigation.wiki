@@ -19,7 +19,7 @@
                 <a target="_blank" href="https://github.com"> GitHub </a>
             </td>
             <td width="20%">
-                <a target="_blank" href="http://mvnrepository.com">公共中央仓库</a>
+                <a target="_blank" href="http://mvnrepository.com">Maven公共中央仓库</a>
             </td>
             <td width="20%">
                 <a target="_blank" href="http://ifeve.com">并发编程网</a>
