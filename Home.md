@@ -156,13 +156,13 @@
         </tr>
         <tr>
             <td width="20%">
-                <a target="_blank" href="https://exmail.qq.com">企业邮箱</a>
-            </td>
-            <td width="20%">
                 <a target="_blank" href="https://www.aliyun.com">阿里云</a>
             </td>
             <td width="20%">
-                <a target="_blank" href="https://cloud.tencent.com/">腾讯云</a>
+                <a target="_blank" href="https://openhome.alipay.com">支付宝开放平台</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://www.alipay.com/">支付宝平台</a>
             </td>
             <td width="20%">
                 <a target="_blank" href="https://www.qiniu.com/">七牛</a>
@@ -173,13 +173,13 @@
         </tr>
         <tr>
             <td width="20%">
-                <a target="_blank" href="https://www.alipay.com/">支付宝平台</a>
-            </td>
-            <td width="20%">
                 <a target="_blank" href="https://open.weixin.qq.com">微信开放平台</a>
             </td>
             <td width="20%">
                 <a target="_blank" href="https://mp.weixin.qq.com/">微信公众号平台</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://cloud.tencent.com/">腾讯云</a>
             </td>
             <td width="20%">
                 <a target="_blank" href="https://developer.apple.com/">IOS开发者平台</a>
@@ -190,19 +190,19 @@
         </tr>
         <tr>
             <td width="20%">
-                <a target="_blank" href="http://open.weibo.com">新浪开放平台</a>
-            </td>
-            <td width="20%">
                 <a target="_blank" href="http://apistore.baidu.com">百度Api Store</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="https://openhome.alipay.com">支付宝开放平台</a>
             </td>
             <td width="20%">
                 <a target="_blank" href="http://open.baidu.com">百度开放平台</a>
             </td>
             <td width="20%">
+                <a target="_blank" href="http://open.weibo.com">新浪开放平台</a>
+            </td>
+            <td width="20%">
                 <a target="_blank" href="https://www.lanhuapp.com/">蓝 湖</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="javascript:viod();">--</a>
             </td>
         </tr>
         <tr>
