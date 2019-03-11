@@ -64,6 +64,23 @@
             </td>
         </tr>
         <tr>
+            <td width="20%">
+                <a target="_blank" href="https://elasticsearch.cn">ELK中文社区</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="http://www.sitemap-xml.org">小爬虫SiteMap</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="http://www.seozixuewang.com">SEO自学网站</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="javascript:viod();">--</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="javascript:viod();">--</a>
+            </td>
+        </tr>
+        <tr>
             <th colspan="5">技术实战</th>
         </tr>
         <tr>
