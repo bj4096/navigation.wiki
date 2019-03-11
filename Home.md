@@ -135,40 +135,6 @@
             </td>
         </tr>
         <tr>
-            <td width="20%">
-                <a target="_blank" href="https://open.oppomobile.com/">Oppo 开放平台</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="https://seller.samsungapps.com">三星应用商店</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="https://dev.vivo.com.cn/home">VIVO应用商店</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="http://open.flyme.cn/">魅族应用商店</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="http://open.lenovo.com/developer/">Lenovo应用商店</a>
-            </td>
-        </tr>
-        <tr>
-            <td width="20%">
-                <a target="_blank" href="https://open.appgionee.com/">金立应用商店</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="javascript:viod();">--</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="javascript:viod();">--</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="javascript:viod();">--</a>
-            </td>
-            <td width="20%">
-                <a target="_blank" href="javascript:viod();">--</a>
-            </td>
-        </tr>
-        <tr>
             <th colspan="5">第三方平台</th>
         </tr>
         <tr>
@@ -257,6 +223,40 @@
             </td>
             <td width="20%">
                 <a target="_blank" href="http://open.uc.cn/">阿里应用商店</a>
+            </td>
+        </tr>
+        <tr>
+            <td width="20%">
+                <a target="_blank" href="https://open.oppomobile.com/">Oppo 开放平台</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://seller.samsungapps.com">三星应用商店</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="https://dev.vivo.com.cn/home">VIVO应用商店</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="http://open.flyme.cn/">魅族应用商店</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="http://open.lenovo.com/developer/">Lenovo应用商店</a>
+            </td>
+        </tr>
+        <tr>
+            <td width="20%">
+                <a target="_blank" href="https://open.appgionee.com/">金立应用商店</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="javascript:viod();">--</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="javascript:viod();">--</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="javascript:viod();">--</a>
+            </td>
+            <td width="20%">
+                <a target="_blank" href="javascript:viod();">--</a>
             </td>
         </tr>
     </table>
